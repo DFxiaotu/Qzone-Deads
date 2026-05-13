@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Qzone Deads</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <h1>Qzone Deads</h1>
+      <p class="subtitle">识别疑似广告说说，并自动点官方“隐藏此动态”。</p>
+
+      <label class="switch">
+        <input id="enabled" type="checkbox">
+        <span>启用插件</span>
+      </label>
+
+      <label class="field">
+        <span>工作模式</span>
+        <select id="moderationMode">
+          <option value="manual">手动模式</option>
+          <option value="auto">自动模式</option>
+        </select>
+      </label>
+
+      <label class="switch auto-only">
+        <input id="autoHide" type="checkbox" disabled>
+        <span>自动模式下直接隐藏</span>
+      </label>
+
+      <label class="field">
+        <span>广告评分阈值</span>
+        <input id="keywordScoreThreshold" type="number" min="1" max="10">
+      </label>
+
+      <label class="field">
+        <span>每次页面最多自动隐藏</span>
+        <input id="maxAutoHidePerRun" type="number" min="1" max="100">
+      </label>
+
+      <label class="field">
+        <span>广告关键词（每行一个）</span>
+        <textarea id="adKeywords" rows="8"></textarea>
+      </label>
+
+      <label class="field">
+        <span>官方广告标记（每行一个）</span>
+        <textarea id="sponsoredMarkerPatterns" rows="4"></textarea>
+      </label>
+
+      <label class="switch">
+        <input id="debug" type="checkbox">
+        <span>输出调试日志</span>
+      </label>
+
+      <div class="actions">
+        <button id="save" type="button">保存设置</button>
+        <button id="reset" type="button" class="secondary">恢复默认</button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <script src="../src/defaults.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

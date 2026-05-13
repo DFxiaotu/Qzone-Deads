@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Qzone Deads",
+  "version": "0.1.0",
+  "description": "Detect likely ad posts in Qzone and auto-hide them with the official hide action.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.qzone.qq.com/*",
+    "https://user.qzone.qq.com/*"
+  ],
+  "action": {
+    "default_title": "Qzone Deads",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.qzone.qq.com/*",
+        "https://user.qzone.qq.com/*"
+      ],
+      "js": [
+        "src/defaults.js",
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f1ea;
+  --panel: #fffdf8;
+  --ink: #1d1b19;
+  --muted: #665f57;
+  --line: #ded4c8;
+  --accent: #a53f2b;
+  --accent-strong: #7f2918;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  font: 14px/1.5 "Microsoft YaHei", "PingFang SC", sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(165, 63, 43, 0.14), transparent 34%),
+    linear-gradient(180deg, #f8f3ed 0%, var(--bg) 100%);
+  color: var(--ink);
+}
+
+.panel {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.subtitle {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.switch,
+.field {
+  display: block;
+  margin: 0 0 12px;
+}
+
+.switch {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--panel);
+  color: var(--ink);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.auto-only {
+  opacity: 0.72;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  flex: 1;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 700;
+  color: #fff7f3;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-strong) 100%);
+  cursor: pointer;
+}
+
+button.secondary {
+  color: var(--ink);
+  background: #ece2d6;
+}
+
+.status {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: var(--muted);
+}
